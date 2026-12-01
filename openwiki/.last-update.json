@@ -1,6 +1,8 @@
 {
-  "updatedAt": "2026-11-11T19:33:46.000Z",
+  "updatedAt": "2026-12-01T08:49:03.149Z",
   "command": "update",
-  "gitHead": "3a0b0e03266c8943c698b56da6e00bee426b7f64",
-  "model": "zcode"
+  "gitHead": "8e2b47eb9bc771c8c3c5b26acda14f7cba3d8474",
+  "model": "agnes-2.5-flash",
+  "status": "complete",
+  "language": "zh-CN"
 }

@@ -1,4 +1,10 @@
-# Architecture
+---
+type: "参考"
+title: "架构"
+openwiki_generated: true
+---
+
+# 架构
 
 库分为四个 MoonBit 包，依赖方向严格单向，无任何循环：
 
