@@ -1,3 +1,10 @@
+---
+type: "参考"
+title: "Testing"
+openwiki_generated: true
+---
+
+```markdown
 # Testing
 
 测试分三层：**白盒单元测试**（黄金值）、**与 Go 参考实现的差分对拍**（行为等价）、**黑盒 API 测试**（公开面可达性与数值）。CI 链为 `moon fmt --check` → `moon check --deny-warn` → `moon build` → 多目标构建（wasm-gc / wasm / js / native）→ `moon test --deny-warn`（[.github/workflows/ci.yml](../.github/workflows/ci.yml)），任何 warning 即失败。
@@ -67,3 +74,4 @@ moon bench tyme/core/rab_byung_leap_bench_wbtest.mbt --target native --release
 3. **CI 单 target**：wasm/js/native 四目标靠本地 `--target all` 手工验证。
 4. **api_test 多数是可达性测试**：数值正确性主要靠白盒 + 差分。
 5. **ShenSha V2 无对拍**：上游无此能力，唯一护栏是 55 条黑盒断言。
+```

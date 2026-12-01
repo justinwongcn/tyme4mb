@@ -1,3 +1,10 @@
+---
+type: "参考"
+title: "天文算法"
+openwiki_generated: true
+---
+
+```markdown
 # 天文算法
 
 `tyme/astronomy` 是无领域类型依赖的纯算法包（仅 import `moonbitlang/core/math`），来源有二：节气/朔日算法引自许剑伟寿星天文历（sxwnl，经 tyme4go 移植），真太阳时公式引自 starainrt/astro（见 README 致谢）。core 侧通过 [imports.mbt](../tyme/core/imports.mbt) 的 `pub using @astronomy` 全量转引。
@@ -58,3 +65,4 @@ core 侧两级使用：`SolarTerm` 粗略日期由 `calc_qi` 推（solar_term.mb
 ## 测试锚点
 
 天文包白盒：`true_solar_time_wbtest.mbt`（11 个 test：J2000 交角精确值、章动 ±15″、视赤经值域、EoT ±0.3h 等）、`solar_position_wbtest.mbt`（2025 二分二至赤纬）。core 回归：`solar_time_wbtest.mbt`（真太阳时四城、EoT 极值、solar_noon↔to_true_solar_time 严格互逆 roundtrip、日出日落分钟级、极昼极夜、半球趋势、12 月 × 7 纬度 × 3 经度不变量扫描）、`solar_term_wbtest.mbt`（2023 冬至）。黑盒：`api_test/test_true_solar_time.mbt`。全清单与运行方式见 [testing.md](testing.md)。
+```
