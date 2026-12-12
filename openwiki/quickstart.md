@@ -1,3 +1,9 @@
+---
+type: "参考"
+title: "Quickstart"
+openwiki_generated: true
+---
+
 # Quickstart
 
 Tyme4MB（`justinwongcn/tyme4mb`，当前 0.2.5，MIT）是 [tyme4go](https://github.com/6tail/tyme4go) v1.5.0 的 MoonBit 逐函数移植，一个中国传统历法计算库：公历、农历、藏历（饶迥历 RabByung）、回历（Hijri）、干支、生肖、节气、月相、法定假日、八字、童限、大运、神煞、宜忌等。零第三方依赖（仅 `moonbitlang/core`），编译目标为 wasm-gc / wasm / js / native（`moon.mod`，`AGENTS.md`）。
