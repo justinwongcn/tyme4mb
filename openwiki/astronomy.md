@@ -1,3 +1,9 @@
+---
+type: "参考"
+title: "天文算法"
+openwiki_generated: true
+---
+
 # 天文算法
 
 `tyme/astronomy` 是无领域类型依赖的纯算法包（仅 import `moonbitlang/core/math`），来源有二：节气/朔日算法引自许剑伟寿星天文历（sxwnl，经 tyme4go 移植），真太阳时公式引自 starainrt/astro（见 README 致谢）。core 侧通过 [imports.mbt](../tyme/core/imports.mbt) 的 `pub using @astronomy` 全量转引。
