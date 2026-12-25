@@ -1,3 +1,9 @@
+---
+type: "参考"
+title: "文化杂项类型"
+openwiki_generated: true
+---
+
 # 文化杂项类型
 
 除历法与命理外，`tyme/core` 还包含大量"从某个历法对象查出文化含义"的小类型。它们几乎全是 [architecture.md](architecture.md) 所述 LoopTyme 组合模式的实例：内嵌环形名称索引 + `next` 推进，部分带"第 N 天"状态（内嵌 `AbstractCultureDay`）。本页是导航地图，各类型语义细节直接看源文件头注释与对应 wbtest。

@@ -1,3 +1,10 @@
+---
+type: "参考"
+title: "架构"
+description: "Tyme4MB 的包分层（base ← astronomy ← core ← facade）、Culture/Tyme/LoopTyme 抽象模型、重导出链与兼容边界、全局可变单点收敛，以及公开 API 修改的工程约定"
+tags: [architecture, moonbit, abstractions]
+---
+
 # Architecture
 
 库分为四个 MoonBit 包，依赖方向严格单向，无任何循环：
@@ -11,7 +18,7 @@ graph LR
     facade --> apitest["api_test / examples"]
 ```
 
-包声明为 `moon.pkg`、模块声明为 `moon.mod`（依赖 feature flags `rr_moon_pkg` / `rr_moon_mod`，工具链 moon 0.1.20260920）。工具链版本、trait 提升约定等环境细节以根目录 `AGENTS.md` 的"MoonBit 项目环境"一节为唯一权威，本页不重复。
+包声明为 `moon.pkg`、模块声明为 `moon.mod`（依赖 feature flags `rr_moon_pkg` / `rr_moon_mod`，工具链 moon 0.1.20261104，moonc v0.10.20+65efd5b93）。工具链版本、trait 提升约定等环境细节以根目录 `AGENTS.md` 的"MoonBit 项目环境"一节为唯一权威，本页不重复。
 
 ## 抽象模型（tyme/base）
 

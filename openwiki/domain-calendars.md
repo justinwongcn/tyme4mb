@@ -1,3 +1,9 @@
+---
+type: "参考"
+title: "历法体系"
+openwiki_generated: true
+---
+
 # 历法体系
 
 `SolarDay` 只包一个 `DayUnit`（[solar_day.mbt](../tyme/core/solar_day.mbt)），是整个历法家族的交换中心；跨历法换算全部是对象方法直连，统一以 `JulianDay` 为中介。本页覆盖公历、农历、干支、藏历、回历、儒略日六个家族及节日/假日/事件三个"日历标注"子系统。
