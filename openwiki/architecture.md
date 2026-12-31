@@ -1,3 +1,9 @@
+---
+type: "参考"
+title: "Architecture"
+openwiki_generated: true
+---
+
 # Architecture
 
 库分为四个 MoonBit 包，依赖方向严格单向，无任何循环：
