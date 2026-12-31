@@ -1,4 +1,10 @@
-# Testing
+---
+type: "参考"
+title: "测试"
+openwiki_generated: true
+---
+
+# 测试
 
 测试分三层：**白盒单元测试**（黄金值）、**与 Go 参考实现的差分对拍**（行为等价）、**黑盒 API 测试**（公开面可达性与数值）。CI 链为 `moon fmt --check` → `moon check --deny-warn` → `moon build` → 多目标构建（wasm-gc / wasm / js / native）→ `moon test --deny-warn`（[.github/workflows/ci.yml](../.github/workflows/ci.yml)），任何 warning 即失败。
 
